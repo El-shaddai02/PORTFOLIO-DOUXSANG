@@ -1,0 +1,146 @@
+/* Explain: CV page styling plus print rules for a clean one-click PDF export. */
+.cv-page {
+    background-color: var(--surface-color);
+}
+
+.cv-toolbar {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.cv-sheet {
+    max-width: 56rem;
+    margin-left: auto;
+    margin-right: auto;
+    padding: 2rem 1.5rem;
+    border: 1px solid var(--border-color);
+    border-radius: var(--radius-lg);
+    background-color: #ffffff;
+    box-shadow: var(--shadow-md);
+}
+
+@media (min-width: 768px) {
+    .cv-sheet {
+        padding: 2.75rem 2.5rem;
+    }
+}
+
+.cv-head {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: 2px solid var(--primary-soft);
+}
+
+.cv-head h1 {
+    font-size: 1.6rem;
+    font-weight: 800;
+}
+
+@media (min-width: 768px) {
+    .cv-head h1 {
+        font-size: 2rem;
+    }
+}
+
+.cv-role {
+    margin-top: 0.5rem;
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+.cv-contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.25rem;
+    margin-top: 0.75rem;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.cv-contact i {
+    color: var(--accent-color);
+}
+
+.cv-photo {
+    flex-shrink: 0;
+    width: 6.5rem;
+    height: 8.25rem;
+    border: 1px solid var(--border-color);
+    border-radius: 14px;
+    object-fit: cover;
+    object-position: top;
+}
+
+.cv-block {
+    padding-top: 1.5rem;
+}
+
+.cv-block h2 {
+    margin-bottom: 0.75rem;
+    padding-left: 0.75rem;
+    border-left: 4px solid var(--accent-color);
+    font-size: 1.15rem;
+    font-weight: 700;
+}
+
+.cv-block p {
+    color: var(--text-muted);
+}
+
+.cv-block .bullet-list li {
+    font-size: 0.92rem;
+}
+
+.cv-grid {
+    display: grid;
+    gap: 1.5rem;
+}
+
+@media (min-width: 768px) {
+    .cv-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+.cv-grid h3 {
+    margin-top: 1rem;
+    margin-bottom: 0.25rem;
+    color: var(--primary-color);
+    font-size: 0.95rem;
+    font-weight: 700;
+}
+
+@page {
+    margin: 14mm;
+}
+
+@media print {
+    .site-header,
+    .site-footer,
+    .floating-actions,
+    .cv-toolbar {
+        display: none !important;
+    }
+
+    .cv-page {
+        background-color: #ffffff;
+    }
+
+    .cv-page .container-x {
+        padding-left: 0;
+        padding-right: 0;
+    }
+
+    .cv-sheet {
+        max-width: none;
+        padding: 0;
+        border: 0;
+        box-shadow: none;
+    }
+}

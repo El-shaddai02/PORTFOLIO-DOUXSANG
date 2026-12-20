@@ -1,0 +1,85 @@
+/* Explain: Layout helpers: container, section spacing, header, footer, hero glow blobs. */
+.container-x {
+    width: 100%;
+    max-width: 74rem;
+    margin-left: auto;
+    margin-right: auto;
+    padding-left: 1rem;
+    padding-right: 1rem;
+}
+
+@media (min-width: 640px) {
+    .container-x {
+        padding-left: 1.75rem;
+        padding-right: 1.75rem;
+    }
+}
+
+.section-pad {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+}
+
+@media (min-width: 768px) {
+    .section-pad {
+        padding-top: 5rem;
+        padding-bottom: 5rem;
+    }
+}
+
+@media (min-width: 1024px) {
+    .section-pad {
+        padding-top: 6rem;
+        padding-bottom: 6rem;
+    }
+}
+
+.section-surface {
+    background-color: var(--surface-color);
+}
+
+.site-header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background-color: rgba(255, 255, 255, 0.92);
+    -webkit-backdrop-filter: blur(14px);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--border-color);
+}
+
+.site-footer {
+    background-color: var(--surface-color);
+    border-top: 1px solid var(--border-color);
+}
+
+.hero-glow {
+    background:
+        radial-gradient(circle at 6% 0%, rgba(124, 58, 237, 0.12), transparent 46%),
+        radial-gradient(circle at 94% 10%, rgba(249, 115, 22, 0.14), transparent 46%),
+        var(--background-color);
+}
+
+.glow-blob {
+    position: absolute;
+    border-radius: var(--radius-full);
+    filter: blur(70px);
+    opacity: 0.55;
+    pointer-events: none;
+}
+
+.glow-blob--violet {
+    width: 22rem;
+    height: 22rem;
+    top: -8rem;
+    right: -6rem;
+    background: radial-gradient(circle, rgba(124, 58, 237, 0.5), transparent 70%);
+}
+
+.glow-blob--orange {
+    width: 18rem;
+    height: 18rem;
+    bottom: -7rem;
+    left: -6rem;
+    background: radial-gradient(circle, rgba(249, 115, 22, 0.35), transparent 70%);
+}

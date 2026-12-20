@@ -1,0 +1,30 @@
+/* Explain: Theme design tokens (violet/orange palette, fonts, radii, shadows). */
+:root {
+    --primary-color: #7c3aed;
+    --primary-hover: #6d28d9;
+    --primary-soft: #ede9fe;
+    --primary-deep: #4c1d95;
+    --secondary-color: #a78bfa;
+    --accent-color: #f97316;
+    --accent-hover: #ea580c;
+    --accent-soft: #ffedd5;
+    --whatsapp-color: #25d366;
+    --whatsapp-hover: #1ebe5b;
+    --success-color: #16a34a;
+    --danger-color: #dc2626;
+    --background-color: #ffffff;
+    --surface-color: #f8f6ff;
+    --surface-strong: #f1ecff;
+    --text-color: #16122a;
+    --text-muted: #6b6584;
+    --border-color: #e8e3f7;
+    --shadow-sm: 0 1px 2px rgba(22, 18, 42, 0.06);
+    --shadow-md: 0 16px 40px -20px rgba(76, 29, 149, 0.35);
+    --shadow-lg: 0 40px 80px -40px rgba(76, 29, 149, 0.45);
+    --radius-sm: 10px;
+    --radius-md: 18px;
+    --radius-lg: 28px;
+    --radius-full: 999px;
+    --font-heading: 'Outfit', sans-serif;
+    --font-body: 'Plus Jakarta Sans', sans-serif;
+}
